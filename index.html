@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawaii Love 💕</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        background: linear-gradient(135deg, #ffc0cb, #ffd6e7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+
+    .container {
+        background: white;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+    }
+
+    h1 {
+        color: #ff69b4;
+        font-size: 28px;
+    }
+
+    button {
+        margin: 15px;
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 20px;
+        background: #ffb6c1;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff69b4;
+        transform: scale(1.1);
+    }
+
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #ff1493;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Who are you? 🎀</h1>
+
+    <button onclick="choose('sankalpa')">Sankalpa</button>
+    <button onclick="choose('sanu')">My Sanu</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function choose(option) {
+        const result = document.getElementById('result');
+
+        if(option === 'sankalpa') {
+            result.innerText = 'No you are my sanu 💕';
+        } else {
+            result.innerText = 'I love you so much 💖';
+        }
+    }
+</script>
+
+</body>
+</html>
